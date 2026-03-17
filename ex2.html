@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Design Summit 2026</title>
+    <!-- Google Fonts & Font Awesome -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- External CSS -->
+    <link rel="stylesheet" href="ex2style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">Design Summit<span> 2026</span></div>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#schedule">Schedule</a></li>
+                <li><a href="#register" class="btn-nav">Register</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-content">
+            <h1>Where Creativity Meets Code</h1>
+            <p>Join the leading design conference of 2026. Three days of inspiration, workshops, and networking.</p>
+            <div class="hero-details">
+                <span><i class="fas fa-calendar-alt"></i> May 10–12, 2026</span>
+                <span><i class="fas fa-map-marker-alt"></i> San Francisco, CA</span>
+            </div>
+            <a href="#register" class="btn btn-primary">Get Your Ticket</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About the Event</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>The Design Summit brings together the brightest minds in UI/UX, product design, and front-end development. Whether you're a seasoned professional or just starting, you'll leave inspired and equipped with new skills.</p>
+                    <p><i class="fas fa-check-circle"></i> 20+ expert speakers</p>
+                    <p><i class="fas fa-check-circle"></i> Hands-on workshops</p>
+                    <p><i class="fas fa-check-circle"></i> Networking opportunities</p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat"><span>500+</span> Attendees</div>
+                    <div class="stat"><span>30</span> Sessions</div>
+                    <div class="stat"><span>10</span> Workshops</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Schedule Section (simple list) -->
+    <section id="schedule" class="schedule">
+        <div class="container">
+            <h2 class="section-title">Event Schedule</h2>
+            <div class="schedule-items">
+                <div class="schedule-item">
+                    <div class="time">09:00 – 10:30</div>
+                    <div class="desc"><strong>Keynote:</strong> The Future of Design</div>
+                </div>
+                <div class="schedule-item">
+                    <div class="time">11:00 – 12:30</div>
+                    <div class="desc"><strong>Workshop:</strong> Design Systems in Practice</div>
+                </div>
+                <div class="schedule-item">
+                    <div class="time">12:30 – 14:00</div>
+                    <div class="desc">Lunch Break & Networking</div>
+                </div>
+                <div class="schedule-item">
+                    <div class="time">14:00 – 15:30</div>
+                    <div class="desc"><strong>Panel:</strong> Accessibility First</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Media & Registration Section (Flexbox required) -->
+    <section id="register" class="media-register">
+        <div class="container">
+            <h2 class="section-title">Experience & Register</h2>
+            <div class="media-register-flex">  <!-- This is the Flex container -->
+                <!-- Media Part (could be video or image gallery) -->
+                <div class="media-box">
+                    <h3><i class="fas fa-play-circle"></i> Event Teaser</h3>
+                    <div class="media-placeholder">
+                        <img src="video.mp4" alt="Conference hall">
+                        <div class="play-button"><i class="fas fa-play"></i></div>
+                    </div>
+                    <p>Watch a sneak peek of last year's highlights.</p>
+                </div>
+                <!-- Registration Form -->
+                <div class="registration-box">
+                    <h3><i class="fas fa-pen"></i> Register Now</h3>
+                    <form action="#" method="post">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" placeholder="e.g., Alex Johnson" required>
+
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="alex@example.com" required>
+
+                        <label for="ticket">Ticket Type</label>
+                        <select id="ticket" name="ticket">
+                            <option value="early">Early Bird ($299)</option>
+                            <option value="regular">Regular ($399)</option>
+                            <option value="vip">VIP ($599)</option>
+                        </select>
+
+                        <button type="submit" class="btn btn-primary btn-block">Secure Your Spot</button>
+                    </form>
+                    <p class="small-note"><i class="fas fa-lock"></i> Your info is safe with us.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-logo">Design Summit 2026</div>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Use</a>
+                <a href="#">Contact</a>
+            </div>
+            <div class="footer-social">
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 Design Summit. All rights reserved.
+        </div>
+    </footer>
+</body>
+</html>
